@@ -1,0 +1,388 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+section {
+    scroll-margin-top: 6rem;
+}
+
+.contenedor {
+    width: 92%;
+    max-width: 75rem;
+    margin: 0 auto;
+}
+
+
+.encabezado {
+    background: #0d2b52;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+    padding: 0.8rem 0;
+}
+
+.logo {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.logo small {
+    display: block;
+    color: #ffc107;
+    font-size: 0.8rem;
+}
+
+.menu {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #ffc107;
+}
+
+
+.boton {
+    display: inline-block;
+    padding: 0.7em 1.3em;
+    border-radius: 0.4em;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+.amarillo {
+    background: #ffc107;
+    color: #0d2b52;
+}
+
+.azul {
+    background: #0d2b52;
+    color: #fff;
+}
+
+.borde {
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+
+.banner {
+    background: linear-gradient(135deg, #0d2b52, #1976d2);
+    color: #fff;
+    padding: 4rem 0;
+}
+
+.banner-contenido {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.banner-texto {
+    flex: 1;
+}
+
+.banner-contenido img {
+    width: 35%;
+    height: 18rem;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.banner h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+}
+
+.banner h2 {
+    color: #ffc107;
+    margin: 0.5rem 0 1rem;
+}
+
+.botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+
+.seccion {
+    padding: 3rem 0;
+}
+
+.seccion h2 {
+    text-align: center;
+    color: #0d2b52;
+    margin-bottom: 2rem;
+}
+
+.gris {
+    background: #f0f3f8;
+}
+
+
+.carreras {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.tarjeta {
+    background: #fff;
+    border-radius: 0.8rem;
+    overflow: hidden;
+    box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+}
+
+.tarjeta-texto {
+    padding: 1rem;
+}
+
+.tarjeta h3 {
+    color: #0d2b52;
+    margin-bottom: 0.5rem;
+}
+
+summary {
+    list-style: none;
+    cursor: pointer;
+    background: #0d2b52;
+    color: #fff;
+    padding: 0.5em 1em;
+    border-radius: 0.4em;
+    margin-top: 1rem;
+    width: fit-content;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+details h4 {
+    margin-top: 1rem;
+}
+
+details ul {
+    padding-left: 1.2rem;
+}
+
+
+.beneficios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.beneficio {
+    flex: 1 1 14rem;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 0.8rem;
+    text-align: center;
+}
+
+.beneficio span {
+    font-size: 2.5rem;
+}
+
+.beneficio h3 {
+    font-size: 1rem;
+}
+
+
+.centrado {
+    text-align: center;
+}
+
+.requisitos {
+    list-style: none;
+    max-width: 40rem;
+    margin: 0 auto 1.5rem;
+    text-align: left;
+}
+
+.requisitos li {
+    background: #f0f3f8;
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.6rem;
+    border-left: 0.3rem solid #ffc107;
+}
+
+
+.contacto {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.contacto > div, .contacto > img {
+    flex: 1;
+    min-width: 0;
+}
+
+.contacto img {
+    height: 18rem;
+    object-fit: cover;
+    border-radius: 0.8rem;
+}
+
+.redes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.redes a {
+    color: #1976d2;
+    font-weight: bold;
+}
+
+.pie {
+    background: #0d2b52;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.pie .redes {
+    justify-content: center;
+    margin: 0.8rem 0;
+}
+
+.pie .redes a {
+    color: #ffc107;
+}
+
+@media (max-width: 1024px) {
+    .carreras {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner-contenido img {
+        width: 70%;
+        height: 16rem;
+    }
+
+    .botones {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .barra {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    .banner h1 {
+        font-size: 2rem;
+    }
+
+    .contacto {
+        flex-direction: column;
+    }
+
+    .contacto img {
+        width: 100%;
+        height: 14rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .barra {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.6rem;
+    }
+
+    .boton {
+        width: 100%;
+    }
+
+    .carreras {
+        grid-template-columns: 1fr;
+    }
+
+    .banner {
+        padding: 2.5rem 0;
+    }
+
+    .banner h1 {
+        font-size: 1.7rem;
+    }
+
+    .banner-contenido img {
+        width: 100%;
+        height: 12rem;
+    }
+
+    .beneficios {
+        flex-direction: column;
+    }
+
+    .beneficio {
+        flex: 1 1 auto;
+    }
+}
